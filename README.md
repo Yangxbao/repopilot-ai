@@ -1,18 +1,8 @@
-<div align="center">
+<img src=".github/cover.svg" width="100%" alt="RepoPilot AI — Java  /  Spring Boot  /  Vue" />
 
-# RepoPilot AI
+**RepoPilot AI**　导入代码仓库 ZIP，通过关键词检索定位实现。问答和 Bug 分析报告附带文件与行号，方便回到源码核对。
 
-**代码库知识问答与 Bug 分析 Agent** —— 帮开发者理解陌生代码库、定位实现、排查 Bug，并给出**可核对依据**的分析报告。
-
-Java 21 · Spring Boot 3.3 · MyBatis-Plus · MySQL 8 / H2 · Vue 3 · TypeScript · Element Plus
-
-[快速开始](#-快速开始) · [功能总览](#-功能总览) · [架构](#-系统架构) · [Mock 演示流程](#-mock-模式演示流程) · [配置真实模型](#-配置真实-ai-模型) · [文档目录](#-文档)
-
-English: RepoPilot AI is a full-stack (Java 21 + Spring Boot 3 + Vue 3) RAG-style agent for codebase Q&A and bug analysis. It imports a repository ZIP, builds a keyword-search index, retrieves evidence first, then asks an AI provider (mock or any OpenAI-compatible remote model) to answer with file/line citations — and never lets the AI touch your code.
-
-</div>
-
----
+[快速开始](#-快速开始)　·　[模拟演示](#-mock-模式演示流程)　·　[模型配置](#-配置真实-ai-模型)
 
 ## 📸 界面预览（真实运行截图）
 
